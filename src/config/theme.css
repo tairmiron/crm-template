@@ -1,0 +1,18 @@
+/* Every colour of the system. Change the values here only. */
+:root {
+  --primary: #2f6f4e;
+  --primary-dark: #1b4d35;
+  --primary-pale: #e4f1df;
+  --hover: #f0f7f1;
+  --ink: #1f2a24;
+  --muted: #5b6b62;
+  --border: #c9d6ce;
+  --soft: #f4f8f5;
+  --danger: #b42318;
+  --warning: #92400e;
+  --warning-pale: #fff7ed;
+  --menu-from: #f8fbf6;
+  --menu-to: #e8efe4;
+  --radius: 8px;
+  --font: 'Assistant', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+}
